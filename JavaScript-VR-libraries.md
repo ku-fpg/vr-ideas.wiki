@@ -16,7 +16,7 @@ The aframe.io stack has four libraries.
 
 See also https://github.com/MozVR/webvr-spec
 
-##### aframe
+#### aframe
 
 [aframe](https://aframe.io/) : use markup to create VR experiences that work across desktop, iOS, Android, and the Oculus Rift.
 
