@@ -12,7 +12,10 @@ Libraries for VR
 Blogs
 
  * http://www.sitepoint.com/bringing-vr-to-web-google-cardboard-three-js/
+ * http://blog.bitops.com/blog/2014/06/26/first-steps-for-vr-on-the-web/
 
 Other
 
  * https://github.com/aframevr/awesome-aframe
+ * https://github.com/andygill/willowbrae
+
