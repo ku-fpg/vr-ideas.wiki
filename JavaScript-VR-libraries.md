@@ -2,4 +2,17 @@ Libraries for VR
 
  * [WebGL](https://en.wikipedia.org/wiki/WebGL) (Web Graphics Library) is a JavaScript API for rendering interactive 3D computer graphics and 2D graphics within any compatible web browser. (wikipedia)
 
- * 
+ * [aframe](https://aframe.io/) : use markup to create VR experiences that work across desktop, iOS, Android, and the Oculus Rift.
+
+ * [three.js](http://threejs.org/) is a library that makes WebGL - 3D in the browser - easy to use. 
+
+ * [mozvr](http://mozvr.com/) "OUR GOAL IS TO HELP BRING HIGH-PERFORMANCE VIRTUAL REALITY TO THE OPEN WEB."
+    * See also https://github.com/MozVR/webvr-spec
+
+Blogs
+
+ * http://www.sitepoint.com/bringing-vr-to-web-google-cardboard-three-js/
+
+Other
+
+ * https://github.com/aframevr/awesome-aframe
