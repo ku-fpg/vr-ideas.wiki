@@ -3,3 +3,7 @@
    * https://decibel.ni.com/content/docs/DOC-46561
 
  * https://en.wikipedia.org/wiki/X3D
+
+## Overviews
+
+ * http://blog.digitaltutors.com/cg-file-formats-you-need-to-know-understanding-obj-fbx-alembic-and-more/
