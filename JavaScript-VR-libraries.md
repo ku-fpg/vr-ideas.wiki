@@ -22,6 +22,9 @@ See also https://github.com/MozVR/webvr-spec
 
 From <https://aframe.io/faq/>: A-Frame embodies the Extensible Web approach to evolving the web platform, which essentially says, “instead of taking years to draft and ship web standards that people might not even want, ship new ideas early and often as JavaScript libraries/frameworks built atop low-level enabling APIs (such as WebGL), let them battle it out in the market, and then look at standardization of the winners.”
 
+ * https://github.com/aframevr/awesome-aframe
+ * https://aframe.io/faq/
+
 ------------------------
 
 ### Blogs
