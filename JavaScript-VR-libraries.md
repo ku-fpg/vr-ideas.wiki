@@ -10,6 +10,8 @@ The aframe.io stack has four libraries.
 
 [three.js](http://threejs.org/) is a library that makes WebGL - 3D in the browser - easy to use. It provides the infrastructure for using WebGL.
 
+ * http://threejs.org/editor/
+
 #### mozvr
 
 [mozvr](http://mozvr.com/) "OUR GOAL IS TO HELP BRING HIGH-PERFORMANCE VIRTUAL REALITY TO THE OPEN WEB."
@@ -24,7 +26,6 @@ From <https://aframe.io/faq/>: A-Frame embodies the Extensible Web approach to e
 
  * https://github.com/aframevr/awesome-aframe
  * https://aframe.io/faq/
-
 ------------------------
 
 There are other stacks
