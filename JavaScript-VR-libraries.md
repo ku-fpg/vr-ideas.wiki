@@ -27,6 +27,15 @@ From <https://aframe.io/faq/>: A-Frame embodies the Extensible Web approach to e
 
 ------------------------
 
+There are other stacks
+
+#### SceneJS
+
+ * http://scenejs.org/
+
+------------------------
+
+
 ### Blogs
 
  * http://www.sitepoint.com/bringing-vr-to-web-google-cardboard-three-js/
