@@ -34,6 +34,10 @@ There are other stacks
 
  * http://scenejs.org/
 
+#### WebVR
+
+ * http://webvr.info/
+
 ------------------------
 
 
