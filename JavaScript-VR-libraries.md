@@ -26,6 +26,7 @@ From <https://aframe.io/faq/>: A-Frame embodies the Extensible Web approach to e
 
  * https://github.com/aframevr/awesome-aframe
  * https://aframe.io/faq/
+ * https://www.youtube.com/watch?v=oroAoCuCc74
 ------------------------
 
 There are other stacks
