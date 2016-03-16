@@ -26,7 +26,6 @@ From <https://aframe.io/faq/>: A-Frame embodies the Extensible Web approach to e
 
  * https://github.com/aframevr/awesome-aframe
  * https://aframe.io/faq/
- * https://www.youtube.com/watch?v=oroAoCuCc74
 
 ------------------------
 
@@ -47,6 +46,10 @@ There are other stacks
 
  * http://www.sitepoint.com/bringing-vr-to-web-google-cardboard-three-js/
  * http://blog.bitops.com/blog/2014/06/26/first-steps-for-vr-on-the-web/
+
+### Talks
+
+ * https://www.youtube.com/watch?v=oroAoCuCc74 <-- this is a good one to start with
 
 ### Other
 
