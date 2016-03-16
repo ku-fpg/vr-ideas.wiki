@@ -50,6 +50,8 @@ There are other stacks
 ### Talks
 
  * https://www.youtube.com/watch?v=oroAoCuCc74 <-- this is a good one to start with
+   * http://blog.carbonfive.com/2015/05/13/getting-started-in-virtual-reality-with-javascript-video-announcing-android-workshop/
+
 
 ### Other
 
