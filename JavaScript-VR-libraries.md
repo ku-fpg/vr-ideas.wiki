@@ -27,6 +27,13 @@ From <https://aframe.io/faq/>: A-Frame embodies the Extensible Web approach to e
  * https://github.com/aframevr/awesome-aframe
  * https://aframe.io/faq/
 
+
+### SceneVR
+
+From <https://www.scenevr.com/>: Build Virtual Reality scenes in your browser using our web-based editor, and then instantly view them in VR using your Google Cardboard. [SceneVR](https://www.scenevr.com/) is built using A-Frame by Mozilla so your scenes are yours to keep forever.
+
+ * https://www.scenevr.com/
+
 ------------------------
 
 There are other stacks
