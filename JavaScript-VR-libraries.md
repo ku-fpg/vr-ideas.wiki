@@ -67,3 +67,5 @@ There are other stacks
  * https://github.com/andygill/willowbrae
  * https://aframevr.tumblr.com/
  * http://tulrich.com/geekstuff/canvas/perspective.html
+ * https://vimeo.com/vizorvr
+ * http://vizor.io/
