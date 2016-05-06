@@ -8,3 +8,4 @@ Demo
 Access
 
     $('a-camera')[0].components['gamepad-controls']
+    document.getElementsByTagName('a-entity')[0].components['gamepad-controls'].data. invertedEnabled = true
