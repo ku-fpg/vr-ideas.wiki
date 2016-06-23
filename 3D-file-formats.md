@@ -8,3 +8,4 @@
 
  * http://blog.digitaltutors.com/cg-file-formats-you-need-to-know-understanding-obj-fbx-alembic-and-more/
  * http://xeolabs.com/articles/scenejs-obj-md2-3ds/
+ * https://en.wikipedia.org/wiki/Polygon_mesh
